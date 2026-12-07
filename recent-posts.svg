@@ -28,18 +28,20 @@
   <text class="heading" x="50" y="30">최근 블로그 글</text>
   <line class="divider" x1="24" y1="42" x2="756" y2="42"/>
     <text class="marker" x="24" y="73">▶</text>
-    <text class="title" x="44" y="73">[프로젝트] 서버가 잠들어도 첫 화면은 바로 열리게 했다 (리버스 프록시)</text>
-    <text class="date" x="756" y="73" text-anchor="end">2026.11.27</text>
+    <rect class="new-badge" x="44" y="62" width="34" height="16" rx="8"/>
+    <text class="new-text" x="61" y="70" text-anchor="middle" dominant-baseline="central">NEW</text>
+    <text class="title" x="86" y="73">[프로젝트] 5분간 보관하라던 예보(데이터)가 저장되지 않은 이…</text>
+    <text class="date" x="756" y="73" text-anchor="end">2026.12.07</text>
     <text class="marker" x="24" y="107">▶</text>
-    <text class="title" x="44" y="107">[AI] HTTP 200인데 챗봇은 답하지 않았다</text>
-    <text class="date" x="756" y="107" text-anchor="end">2026.11.17</text>
+    <text class="title" x="44" y="107">[프로젝트] 서버가 잠들어도 첫 화면은 바로 열리게 했다 (리버스 프록시)</text>
+    <text class="date" x="756" y="107" text-anchor="end">2026.11.27</text>
     <text class="marker" x="24" y="141">▶</text>
-    <text class="title" x="44" y="141">[AI][컨퍼런스 후기] NVIDIA AI Day Seoul 2026, 같은 원칙으로 만들었는데 왜 FlyGa…</text>
-    <text class="date" x="756" y="141" text-anchor="end">2026.11.11</text>
+    <text class="title" x="44" y="141">[AI] HTTP 200인데 챗봇은 답하지 않았다</text>
+    <text class="date" x="756" y="141" text-anchor="end">2026.11.17</text>
     <text class="marker" x="24" y="175">▶</text>
-    <text class="title" x="44" y="175">[프로젝트] Cloud Run이 잠든 동안 흰 화면 대신 로딩 화면을 띄웠다</text>
-    <text class="date" x="756" y="175" text-anchor="end">2026.11.08</text>
+    <text class="title" x="44" y="175">[AI][컨퍼런스 후기] NVIDIA AI Day Seoul 2026, 같은 원칙으로 만들었는데 왜 FlyGa…</text>
+    <text class="date" x="756" y="175" text-anchor="end">2026.11.11</text>
     <text class="marker" x="24" y="209">▶</text>
-    <text class="title" x="44" y="209">[AI] 질문하면 내 블로그 글로 답하는 챗봇을 만들었다</text>
-    <text class="date" x="756" y="209" text-anchor="end">2026.10.29</text>
+    <text class="title" x="44" y="209">[프로젝트] Cloud Run이 잠든 동안 흰 화면 대신 로딩 화면을 띄웠다</text>
+    <text class="date" x="756" y="209" text-anchor="end">2026.11.08</text>
 </svg>
