@@ -28,9 +28,7 @@
   <text class="heading" x="50" y="30">최근 블로그 글</text>
   <line class="divider" x1="24" y1="42" x2="756" y2="42"/>
     <text class="marker" x="24" y="73">▶</text>
-    <rect class="new-badge" x="44" y="62" width="34" height="16" rx="8"/>
-    <text class="new-text" x="61" y="70" text-anchor="middle" dominant-baseline="central">NEW</text>
-    <text class="title" x="86" y="73">[프로젝트] 5분간 보관하라던 예보(데이터)가 저장되지 않은 이…</text>
+    <text class="title" x="44" y="73">[프로젝트] 5분간 보관하라던 예보(데이터)가 저장되지 않은 이유</text>
     <text class="date" x="756" y="73" text-anchor="end">2026.12.07</text>
     <text class="marker" x="24" y="107">▶</text>
     <text class="title" x="44" y="107">[프로젝트] 서버가 잠들어도 첫 화면은 바로 열리게 했다 (리버스 프록시)</text>
