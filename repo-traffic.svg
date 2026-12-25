@@ -74,7 +74,7 @@
   <rect class="card" x="0.5" y="0.5" width="779" height="321" rx="12"/>
   <text class="heading" x="28" y="36">Repository Visitors</text>
   <text class="subtle" x="28" y="56">Long-term traffic, generated daily</text>
-  <text class="subtle" x="752" y="36" text-anchor="end">Updated 2026.12.25</text>
+  <text class="subtle" x="752" y="36" text-anchor="end">Updated 2026.12.26</text>
   <line class="divider" x1="28" y1="76" x2="752" y2="76"/>
 
 
@@ -91,12 +91,12 @@
   <text class="subtle" x="96" y="292">Top repo: hanjeok-agent</text>
 
   <text class="metric-label" x="318" y="112">Total Views</text>
-  <text class="metric-value" x="496" y="112" text-anchor="end">1,092</text>
+  <text class="metric-value" x="496" y="112" text-anchor="end">1,097</text>
   <text class="metric-label" x="548" y="112">Unique Visitors</text>
-  <text class="metric-value" x="728" y="112" text-anchor="end">372</text>
+  <text class="metric-value" x="728" y="112" text-anchor="end">376</text>
 
   <text class="metric-label" x="318" y="148">Total Clones</text>
-  <text class="metric-value" x="496" y="148" text-anchor="end">19,122</text>
+  <text class="metric-value" x="496" y="148" text-anchor="end">19,221</text>
   <text class="metric-label" x="548" y="148">Recent Top Views</text>
   <text class="metric-value" x="728" y="148" text-anchor="end">7</text>
 
@@ -108,13 +108,13 @@
     <rect class="bar" x="536" y="209" width="144" height="8" rx="4"/>
     <text class="repo-count" x="724" y="220">7</text>
     <text class="rank" x="322" y="252">2</text>
-    <text class="repo" x="348" y="252">kotlin-spring-modulit...</text>
+    <text class="repo" x="348" y="252">json-csv-bridge</text>
     <rect class="bar-bg" x="536" y="241" width="144" height="8" rx="4"/>
-    <rect class="bar" x="536" y="241" width="144" height="8" rx="4"/>
-    <text class="repo-count" x="724" y="252">7</text>
+    <rect class="bar" x="536" y="241" width="123" height="8" rx="4"/>
+    <text class="repo-count" x="724" y="252">6</text>
     <text class="rank" x="322" y="284">3</text>
-    <text class="repo" x="348" y="284">lexwatch</text>
+    <text class="repo" x="348" y="284">insurance-claims-plat...</text>
     <rect class="bar-bg" x="536" y="273" width="144" height="8" rx="4"/>
-    <rect class="bar" x="536" y="273" width="82" height="8" rx="4"/>
-    <text class="repo-count" x="724" y="284">4</text>
+    <rect class="bar" x="536" y="273" width="41" height="8" rx="4"/>
+    <text class="repo-count" x="724" y="284">2</text>
 </svg>
