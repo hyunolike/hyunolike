@@ -70,6 +70,17 @@ As a finalist, I was invited to NVIDIA AI Day Seoul 2026. Comparing our work wit
 [![최근 블로그 글](./recent-posts.svg)](https://hyunolike.tistory.com/)
 
 <p align="center">
+  <a href="https://ai-nunchi-game.hyunolike.dev/en/">
+    <img src="./img/ai-nunchi-game-banner.png" width="600" alt="AI Nunchi Game: six AIs answered the same question. Pick a name they said, but pick it alone. Go alone for double points, crowd in and split them, or score zero if no AI said it. A 2-minute browser game in Korean, English and Japanese. Passed the preliminary round of the GenRank.com Contest 2027." />
+  </a>
+</p>
+<p align="center">
+  <strong>AI Nunchi Game</strong><br />
+  A two-minute game about guessing what AIs said.<br />
+  <sub>Playable in Korean, English and Japanese · Click the banner to play</sub>
+</p>
+
+<p align="center">
   <a href="https://pixel-visitor-village.pages.dev/#demo">
     <img src="./img/pixel-visitor-village-banner.gif" width="600" alt="Pixel Visitor Village: an animated pixel village for your Tistory daily visitor count. Click to explore the demo." />
   </a>
